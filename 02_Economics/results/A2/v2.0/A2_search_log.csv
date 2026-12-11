@@ -1,0 +1,8 @@
+﻿question,route_1_actual,route_2_actual,results
+Q01,Eurostat construction labour productivity apparent labour productivity 2023 employment construction EU structural business statistics,Rosstat национальные счета таблицы затраты-выпуск; NBS 第五次全国经济普查 建筑业,S07/S13/S42; G01
+Q02,NAHB 2024 cost of constructing a home survey; Skanska 2024 results; D.R. Horton SEC 2026,Caltrans bid summary 04-2K7404; WSDOT bid tabulation; SCF school; Росстат Инвестиции затраты на оплату труда,S15–22; S02; G02/G03
+Q03,BLS construction labor productivity 2024 2025; Goolsbee Syverson NBER; Eurostat productivity national accounts,Росстат индексы производительности труда 2024 2025; 国家统计局 建筑业 劳动生产率,S01/S04–09/S14/S40; G04/G10
+Q04,BLS JOLTS annual rate 2025; Eurostat JVS construction; ILO construction employment,Росстат зарплата строительство 2024; 国家统计局 2025年农民工监测调查报告,S01/S02/S10–13/S38/S39; G05
+Q05,FAR 52.232-27; EUR-Lex 2011/7 and 2014/24; EPBD 2028 2030 GWP,ПП 331 ТИМ застройщик; 保障中小企业款项支付条例 2025; 工程总承包 管理办法,S29–35; G06
+Q06,Love rework 346 projects; Flyvbjerg 258; GAO GSA project cost; McKinsey 98% original,Eurostat env_wasgen 2022; BLS CFOI 2024; UNEP global report 2025–2026,S22–28; G07/G11
+F01–F04,WEF 2018 construction labour technology; Чулок РЖМ 11638 direct,Rosstat/Eurostat links; MIIT payments; EPBD disclosure,S29–37; S44–45; G08/G09

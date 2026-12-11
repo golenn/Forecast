@@ -1,0 +1,8 @@
+﻿case,period,category,amount,currency,share_pct,denominator,source_id,claim_id,limitations
+NAHB typical single-family,2024,Участок с финансированием,91057,USD,13.7,sale price,A2-S15,A2-C102,41 ответ; не объект
+NAHB typical single-family,2024,Строительные затраты,428215,USD,64.4,sale price,A2-S15,A2-C104,41 ответ; не объект
+NAHB typical single-family,2024,Финансирование отдельно,10220,USD,1.5,sale price,A2-S15,A2-C106,41 ответ; не объект
+NAHB typical single-family,2024,Накладные и общие,38248,USD,5.7,sale price,A2-S15,A2-C108,41 ответ; не объект
+NAHB typical single-family,2024,Маркетинг,5633,USD,0.8,sale price,A2-S15,A2-C110,41 ответ; не объект
+NAHB typical single-family,2024,Комиссия продаж,18955,USD,2.8,sale price,A2-S15,A2-C112,41 ответ; не объект
+NAHB typical single-family,2024,Прибыль до налогов,72971,USD,11,sale price,A2-S15,A2-C114,41 ответ; не объект

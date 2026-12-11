@@ -1,0 +1,5 @@
+﻿project,geography,year,segment,baseline,second_value,currency,comparison_type,change_pct,contract_or_procurement,claims,limitations
+Caltrans 04-2K7404,США,2024,дорога,16524521,9755877.29,USD,engineer estimate vs bid rank 1,-40.96,cost+time tender; 109 items; 8 bids,A2-C131;A2-C132;A2-C169;A2-C134,не фактическая стоимость
+Okehampton Primary School,Великобритания,2018,школа,4354992,4375899,GBP,Gateway 2 vs 3,0.48,two-stage open book,A2-C135;A2-C136;A2-C170,не финальный факт; 450 мест
+Totnes St John extension,Великобритания,NA,реконструкция,1304215,1304215,GBP,Gateway 2 vs 3,0,two-stage open book,A2-C137;A2-C138,кейс признает задержки; не итоговый срок
+GSA modernization,США,FY2014–18,модернизация,21.8,24.5,млн USD,исходный контракт vs исходный+изменение,12.39,изменение требований,A2-C149;A2-C150;A2-C174,не финальная стоимость

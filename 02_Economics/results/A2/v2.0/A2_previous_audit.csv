@@ -1,0 +1,10 @@
+﻿previous_claim,internal_review_status,finding,source_ids,action
+v1-US productivity >30% decline 1970–2020,PARTIAL,"Richmond Fed and NBER support long-run decline/stagnation, not universal; BLS subsectors opposite",A2-S04;A2-S05;A2-S06,Use qualitative long-term statement; do not make uniform 2024 claim
+v1-RU 2–3 / 5–6 times,UNSUPPORTED as measurement,"Tatarstan republishes public official estimate, no comparable metrics",A2-S36;A2-S01,Exclude factor as measured international comparison
+v1-RU 2018 employment 6.3m,PARTIAL,2018 initial source secondary; use 2024 6.8m Rosstat rounded,A2-S02,Replace time point; no inference on migrant share
+v1-RU wage +30% 2024,CORRECTED,71707→85606 = +19.38% nominal average organizations,A2-S01;A2-S02,Use +19.4%; other job ads/regions not equivalent
+v1-labor 20–40% budget,UNSUPPORTED as universal,2024 Russia direct pay 20.3% of all costs; NAHB labor embedded packages,A2-S02;A2-S15,Report denominator; no universal range
+v1-98% & 77% megaprojects,PARTIAL source located,"McKinsey original, sample not disclosed in available text; GAO shows baseline issue",A2-S24;A2-S22;A2-S25,Do not promote to general fact
+"v1-EU waste 37% in 2020, +6% 2010–20",PARTIAL,Eurostat 2022 38.4% all waste; historical claim not independently reproduced,A2-S27,Replace with dated 2022 value; no trend claim
+v1-US ~20% fatal injuries,CORRECTED scope,1034 private construction / 5070 all = 20.39%; not occupation or risk rate,A2-S26,Use explicit denominator
+v1-integrated contracts increasingly adopted,UNSUPPORTED as trend,"Normative availability verified, not prevalence",A2-S35;A2-S31,"Describe types, leave penetration NA"
