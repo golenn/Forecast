@@ -1,0 +1,8 @@
+"Покупатель","Поставщик/продукт","Дата/ID","Сумма","Тип","Источник"
+"DC Courts, USA","Procore","PIID 95C67826P0289; action 15.07.2026; срок 13.08.26–12.08.27","42 136,73 USD","obligated и outlayed совпадают; не складывать","C2-S043/C043"
+"East West Rail, UK","Bentley ProjectWise + ALIM","OCID ocds-h6vhtk-06b8ac; платеж 03.07.26; публикация 16.10.26","694 283,11 GBP без VAT","фактический платеж; не повторять как отдельный award","C2-S044/C044; S050"
+"East West Rail, UK","Bentley ProjectWise + ALIM","OCID ocds-h6vhtk-06b8ac; 25.09.26; published 16.10.26","54 569,96 GBP без VAT","Отдельная запись платежа того же OCID; не новый контракт","C2-S097;C2-C203"
+"Luton Council, UK","Autodesk через ARKANCE","DN784457; award 17.12.25; срок 19.01.26–18.01.28","132 515,15 GBP","award; не оплата; включает услуги по лицензиям","C2-S045/C045"
+"Deutsche Bundesbank, DE","Autodesk AEC Collection","TED 199669-2025, 28.03.25","30 лицензий; цена NA","award notice copy, p.1","C2-S046/C049"
+"嘉应学院, CN","Glodon BIM takeoff + cloud costing","13.08.26; package 1, items 1-4/1-5","200 000 + 200 000 CNY, по 4 000 за комплект","две строки одного пакета; учебная закупка; не весь контракт","C2-S047/C046–048"
+"ХМАО, РФ","Renga через АСКОН-Урал","25.11.24; ID маскирован","320 000 RUB за 2 лицензии","сообщение агрегатора; E1; не подтвержденная оплата","C2-S018/C027"
