@@ -1,0 +1,42 @@
+digraph G {
+graph [rankdir=LR, bgcolor="white", pad="0.25", nodesep="0.24", ranksep="0.6", fontname="DejaVu Sans", labelloc=t, label="Ключевые технологические зависимости (выборка)
+Все связи — условные причинные гипотезы", fontsize=18];
+node [shape=box, style="rounded,filled", color="#b4c6d6", fillcolor="#eff5fa", fontname="DejaVu Sans", fontsize=11];
+edge [color="#547998", fontname="DejaVu Sans", fontsize=9, arrowsize=.7];
+"B1-N01" [label="N01  Нормы"];
+"B1-N02" [label="N02  Качество данных"];
+"B1-N03" [label="N03  Кадры / безопасность"];
+"B1-N04" [label="N04  Повторный спрос"];
+"B1-N05" [label="N05  Логистика / инфраструктура"];
+"B1-N07" [label="N07  Резервирование"];
+"B1-T01" [label="T01  BIM / коллизии"];
+"B1-T02" [label="T02  CDE"];
+"B1-T03" [label="T03  Двойник"];
+"B1-T06" [label="T06  Агенты"];
+"B1-T07" [label="T07  Роботы операций"];
+"B1-T09" [label="T09  UAV / LiDAR"];
+"B1-T10" [label="T10  CV-прогресс"];
+"B1-T11" [label="T11  IoT"];
+"B1-T12" [label="T12  Префаб"];
+"B1-T13" [label="T13  Модули"];
+"B1-T16" [label="T16  LC3 / SCM"];
+"B1-T17" [label="T17  CCS"];
+"B1-T19" [label="T19  Снабжение"];
+"B1-T20" [label="T20  IFC / IDS / ИБ"];
+"B1-T20" -> "B1-T01" [label="+"];
+"B1-T01" -> "B1-T02" [label="+"];
+"B1-T01" -> "B1-T03" [label="+"];
+"B1-T11" -> "B1-T03" [label="+"];
+"B1-T09" -> "B1-T10" [label="+"];
+"B1-N02" -> "B1-T06" [label="+"];
+"B1-N03" -> "B1-T07" [label="+"];
+"B1-T01" -> "B1-T07" [label="+"];
+"B1-N04" -> "B1-T12" [label="+"];
+"B1-T12" -> "B1-T13" [label="+"];
+"B1-N05" -> "B1-T13" [label="+"];
+"B1-N01" -> "B1-T16" [label="+"];
+"B1-N05" -> "B1-T17" [label="+"];
+"B1-T02" -> "B1-T19" [label="+"];
+"B1-N07" -> "B1-T02" [label="+"];
+"B1-T20" -> "B1-N07" [label="+"];
+}

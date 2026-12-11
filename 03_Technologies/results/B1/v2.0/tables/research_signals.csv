@@ -1,0 +1,10 @@
+﻿family,chronology,claim_ids,interpretation,patent_signal
+BIM/CDE,2014 EU procurement; 2018 ISO 19650; 2024 IFC 4.3/IDS; 2025 РФ Setl,B1-C012;B1-C013;B1-C015;B1-C029;B1-C032,Формализация требований и полевой кейс,NA: нет сопоставимой статистики патентных семейств
+DT,2022 POC Toronto; 2024 taxonomy 112; 2026 lifecycle review,B1-C017;B1-C036;B1-C044,Сдвиг к связке данных/приложений,NA
+AI/ML/agents,2020 Revit release; 2021 review; 2026 acquisition Datagrid,B1-C027;B1-C035;B1-C040,"Различать оптимизацию, ML и агенты",NA
+Robotics,2022 полевой корпус 10 роботов; 2023 HRC; 2026 Komatsu,B1-C018;B1-C028;B1-C039,Разработка отдельных операций и ограниченной автономии,NA
+IoT/CV/UAV,2022 CV и UAV; 2024 automated inspection,B1-C038;B1-C042,Структурирование pipeline измерений,NA
+Offsite / additive,2020 физика экструзии; 2024 обзор offsite; 2025 серия стен и патент,B1-C019;B1-C030;B1-C037;B1-C041,"Реология, армирование и проектирование под производство","WO2025189107A1 (PCT/US2025/018931, Family ID 96991509, priority 2024-03-08); A8 не второй патент"
+Materials,2018 LC3 пилот; 2024 self-healing; 2025 Brevik; 2026 mass timber база,B1-C020;B1-C021;B1-C022;B1-C033;B1-C034,Материал и системная инфраструктура — разные стадии,NA
+Supply/lifecycle,2023–25 клиенты Procore; 2026 M&A,B1-C024;B1-C025;B1-C026;B1-C027,Коммерческая платформа — не доказательство ROI,NA
+Security/interoperability,2020 ISO 19650-5 и инцидент; 2024 IFC/IDS,B1-C012;B1-C031;B1-C032,Зрелость общего ИБ не равна внедрению в AEC,NA

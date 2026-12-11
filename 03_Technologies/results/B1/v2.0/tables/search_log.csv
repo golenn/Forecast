@@ -1,0 +1,17 @@
+﻿question_id,query_or_route,result,access_status,source_ids
+B1-Q01,construction technologies BIM CDE digital twin construction review; site:buildingsmart.org IFC IDS,"buildingSMART IFC/IDS, AI review and CV review",доступ к индексированному тексту,B1-S02;B1-S09;B1-S11;B1-S27
+B1-Q01,site:autodesk.com model coordination; site:sec.gov Procore 2025; site:iconbuild.com Wolf Ranch,продуктовые функции и коммерческие сигналы,смешанный доступ,B1-S16;B1-S21;B1-S23
+B1-Q02,construction digitalization bibliometric 2013 2023 127 99 China Russia 61,точный первоисточник 10.3390/buildings14092729; реплика полного текста,текст частично открыт,B1-S01
+B1-Q02,construction digital twin taxonomy; computer vision progress monitoring; robotics review; offsite meta-synthesis; Mechtcherine,научные обзоры по семействам,индексированные аннотации,B1-S10;B1-S11;B1-S12;B1-S14;B1-S15
+B1-Q02,site:patents.google.com 3D printing construction; site:epo.org construction patent landscape; site:wipo.int construction robotics patents,одна проверенная семья в агрегаторе; EPO корпус не найден,частичный,B1-S32
+B1-Q03,site:eur-lex.europa.eu 2014/24/EU article 22; site:gsa.gov BIM P100; Россия постановления 331 614,"разные правовые области, не единый mandate",ЕС текст открыт; GSA PDF текст; РФ индексированная правовая база,B1-S04;B1-S05;B1-S06;B1-S07
+B1-Q03,Россия ТИМ доля застройщиков 2026 ДОМ РФ; site:gov.cn 智能建造; 住房城乡建设部 试点城市 2024,"49% РФ Q2 и 24 пилотных города Китая, официальный отчет",открыты Минтранс и Hunan,B1-S43;B1-S44;B1-S45
+B1-Q03,site:komatsu.com autonomous construction 2026; site:woodworks.org mass timber 2026; Renga Setl Group,продуктовые/полевые наблюдения,частичный,B1-S17;B1-S25;B1-S26
+B1-Q04,Safety quality schedule cost impacts ten construction robots; human robot collaboration; offsite barriers,полевой корпус и обзоры ограничений,"аннотации, не полный корпус",B1-S13;B1-S14;B1-S38
+B1-Q04,self healing concrete review bacteria durability; LC3 pilot; IEA cement,физические ограничения и альтернативы,частичный,B1-S18;B1-S33;B1-S35
+B1-Q05,site:eur-lex.europa.eu 2024/1275 GWP; site:iea.org cement breakthrough 2025 2026; site:sec.gov Procore Datagrid,"регуляторный график и датированные сигналы, условные горизонты",частичный,B1-S18;B1-S20;B1-S21;B1-S47
+B1-Q06,construction digital twin application technology data triad; CV progress; offsite and HRC,механизмы зависимостей; причинность не установлена,аннотации,B1-S10;B1-S11;B1-S14;B1-S38
+B1-F01,EU digital adoption construction 2024 RICS; JRC 221 emerging technologies; Procore 2025,контртренд стагнации и сигналы,"BUILD UP открыт, JRC индексирован",B1-S21;B1-S30;B1-S46
+B1-F02,Bouygues Construction ransomware 2020; 3D concrete printing patent family; extrusion physics,PDF первичного инцидента и патентное семейство,PDF и карта family открыты,B1-S15;B1-S29;B1-S32
+B1-F03,WEF construction future scenarios 2018; JRC weak signals; IEA cement,основания полюсов; собственная тематическая модель,частичный,B1-S18;B1-S30;B1-S31
+B1-F04,"поиск исходных чисел Scopus, проверка страниц Чулок и построение собственных визуализаций",не воссоздаем неподтвержденную co-occurrence сеть,реальные PNG и CSV,B1-S01

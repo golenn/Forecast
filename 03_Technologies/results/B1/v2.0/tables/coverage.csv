@@ -1,0 +1,11 @@
+﻿question_id,required_output,status,report_section,evidence_ids,gap_ids
+B1-Q01,"20 конкретных применений, задача, исторический/текущий способ, механизм, продукты",COMPLETE,§2; applications.csv,B1-C012;B1-C019;B1-C024;B1-C028;B1-C033;B1-C035;B1-C038;B1-C043,NA
+B1-Q02,"Обзоры, хронология, публикационные и патентные сигналы",PARTIAL,§3; research_signals.csv; indicators.csv,B1-C001;B1-C004;B1-C011;B1-C017;B1-C018;B1-C030;B1-C033;B1-C034;B1-C041,B1-G01;B1-G02;B1-G06
+B1-Q03,"Матрица технической и коммерческой зрелости, региональные данные",PARTIAL,§4; maturity_matrix.csv; geography.csv,B1-C012;B1-C013;B1-C014;B1-C015;B1-C016;B1-C019;B1-C020;B1-C022;B1-C028;B1-C029;B1-C047;B1-C048;B1-C050,B1-G03;B1-G04;B1-G07
+B1-Q04,"Потенциал, ограничения, издержки и альтернативные объяснения",COMPLETE,§5; potential_limits.csv,B1-C018;B1-C037;B1-C038;B1-C039;B1-C041,B1-G10
+B1-Q05,Условные горизонты 2030/35/40 и ведущие индикаторы,PARTIAL,§6; horizons.csv,B1-C019;B1-C021;B1-C023;B1-C027;B1-C028;B1-C030;B1-C033,B1-G05;B1-G08
+B1-Q06,"Карта узлов/ребер, условия, знаки, лаги, альтернативы",COMPLETE,§7; nodes.csv; links.csv,B1-C012;B1-C017;B1-C018;B1-C028;B1-C031;B1-C037;B1-C038,B1-G13
+B1-F01,3–7 драйверов и слабых сигналов с контртрендами,COMPLETE,§8; drivers.csv,B1-C012;B1-C021;B1-C023;B1-C027;B1-C028;B1-C031;B1-C032;B1-C037;B1-C047;B1-C051,B1-G09
+B1-F02,"1–3 джокера, наблюдаемые сигналы и цепочки",COMPLETE,§9; jokers.csv,B1-C019;B1-C030;B1-C031;B1-C032;B1-C041,B1-G11
+B1-F03,2–4 неопределенности и тематические траектории,COMPLETE,§10; uncertainties.csv,B1-C012;B1-C018;B1-C021;B1-C023;B1-C027;B1-C028;B1-C037,B1-G12
+B1-F04,"Не менее двух реальных визуализаций, выводы и воспроизводимость",COMPLETE,§11; figures/; visualization_index.md,B1-C001;B1-C002;B1-C003;B1-C004;B1-C024;B1-C025;B1-C026;B1-C047,B1-G14

@@ -1,0 +1,4 @@
+﻿calculation_id,formula,input_claim_ids,assumptions_ids,result,unit,range,checks
+B1-K01,(17850/16367)^(1/2)-1,B1-C024;B1-C026,NA,4.432,% в год,NA,"конец 2023–конец 2025, два года; только KPI одной платформы"
+B1-K02,127/6,B1-C001;B1-C004,NA,21.17,раз,NA,отношение наблюдений; не CAGR из-за неполного 2023 и узкой выборки
+B1-K03,"best=1+count(other.low>own.high); worst=1+count(other.high>=own.low); scores clipped [1,5]",B1-C101;B1-C102;B1-C103;B1-C104;B1-C105;B1-C106;B1-C107;B1-C108;B1-C109;B1-C110;B1-C111;B1-C112;B1-C113;B1-C114;B1-C115;B1-C116;B1-C117;B1-C118;B1-C119;B1-C120,B1-A01,Диапазоны рангов в radar_inputs.csv,ранг,1–20,Консервативная граница; худший ранг при неблагоприятном tie-break; не вероятностная оценка
