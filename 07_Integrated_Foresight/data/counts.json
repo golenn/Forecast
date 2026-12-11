@@ -1,0 +1,37 @@
+{
+  "claims": 917,
+  "indicators": 649,
+  "sources": 376,
+  "drivers": 37,
+  "jokers": 13,
+  "uncertainties": 19,
+  "links": 75,
+  "coverage": {
+    "A1": {
+      "PARTIAL": 10
+    },
+    "A2": {
+      "PARTIAL": 8,
+      "COMPLETE": 2
+    },
+    "B1": {
+      "COMPLETE": 7,
+      "PARTIAL": 3
+    },
+    "B2": {
+      "PARTIAL": 4,
+      "COMPLETE": 6
+    },
+    "C1": {
+      "COMPLETE": 5,
+      "PARTIAL": 5
+    },
+    "C2": {
+      "PARTIAL": 10
+    }
+  },
+  "external_extract": 670,
+  "inventory": 252,
+  "exact_duplicate_rows": 0,
+  "semantic_alias_rows": 132
+}
