@@ -1,0 +1,13 @@
+﻿driver_id,dimension,base,min_score,max_score,best_rank,worst_rank,rank_method
+B2-D01,impact,5,4,5,1,5,competition rank; ties equal; all independent ±1 perturbations clipped 1–5
+B2-D02,impact,4,3,5,1,6,competition rank; ties equal; all independent ±1 perturbations clipped 1–5
+B2-D03,impact,4,3,5,1,6,competition rank; ties equal; all independent ±1 perturbations clipped 1–5
+B2-D04,impact,4,3,5,1,6,competition rank; ties equal; all independent ±1 perturbations clipped 1–5
+B2-D05,impact,3,2,4,1,6,competition rank; ties equal; all independent ±1 perturbations clipped 1–5
+B2-D06,impact,4,3,5,1,6,competition rank; ties equal; all independent ±1 perturbations clipped 1–5
+B2-D01,uncertainty,3,2,4,1,6,competition rank; ties equal; all independent ±1 perturbations clipped 1–5
+B2-D02,uncertainty,4,3,5,1,6,competition rank; ties equal; all independent ±1 perturbations clipped 1–5
+B2-D03,uncertainty,4,3,5,1,6,competition rank; ties equal; all independent ±1 perturbations clipped 1–5
+B2-D04,uncertainty,4,3,5,1,6,competition rank; ties equal; all independent ±1 perturbations clipped 1–5
+B2-D05,uncertainty,3,2,4,1,6,competition rank; ties equal; all independent ±1 perturbations clipped 1–5
+B2-D06,uncertainty,5,4,5,1,4,competition rank; ties equal; all independent ±1 perturbations clipped 1–5

@@ -1,0 +1,528 @@
+# B2 — карточки наблюдений и сравнительных кейсов
+
+Единица анализа указана отдельно. 18 карточек = 6 оценок типов роботов (не шесть независимых экспериментов), 4 отдельных моста, 1 дорожный проект, 4 прочих проектных/групповых примера, 1 модельный BIM-кейс и 2 когорты эксплуатации. Это НЕ 18 отдельных полноценных проектов. E1–E2 относятся к источнику, не доказательству причинности. NA — не опубликовано/не извлечено.
+
+## B2-K01 — Hilti
+- **claim_id**: B2-E01
+- **technology**: Роботы
+- **geography**: многострановая серия; страна конкретного объекта NA
+- **customer_supplier**: DPR / Hilti
+- **period**: до 2022
+- **segment**: строительные операции
+- **scale**: 1–2 проекта на тип; вся серия 12
+- **function**: сверление
+- **baseline**: традиционная операция
+- **counterfactual**: сопоставление авторов с традиционным процессом
+- **control_group**: нет рандомизации; сравнение
+- **observation_period**: NA
+- **sample**: 1–2 проекта на тип; вся серия 12
+- **metric**: стоимость операции
+- **baseline_value**: NA
+- **result_value**: NA
+- **result**: изменение стоимости +6%; отношение сроков традиц./робот 1.2x
+- **value**: -6
+- **unit**: % экономии затрат
+- **relative_saving_pct**: -6
+- **claim_type**: EST
+- **source_ids**: B2-S17;B2-S18
+- **locator**: Table 1; Table 14
+- **evidence_grade**: E2
+- **design**: сравнительная оценка процесса, часть входов от партнеров
+- **confounders**: геометрия, загрузка, ставки, подготовка, границы операции
+- **limitations**: таблица доступна в индексе; проектные исходники и фактические платежи NA; не причинный эффект
+
+## B2-K02 — Spot
+- **claim_id**: B2-E02
+- **technology**: Роботы
+- **geography**: многострановая серия; страна конкретного объекта NA
+- **customer_supplier**: NCC / Boston Dynamics
+- **period**: до 2022
+- **segment**: строительные операции
+- **scale**: 1–2 проекта на тип; вся серия 12
+- **function**: съемка
+- **baseline**: традиционная операция
+- **counterfactual**: сопоставление авторов с традиционным процессом
+- **control_group**: нет рандомизации; сравнение
+- **observation_period**: NA
+- **sample**: 1–2 проекта на тип; вся серия 12
+- **metric**: стоимость операции
+- **baseline_value**: NA
+- **result_value**: NA
+- **result**: изменение стоимости +24%; отношение сроков традиц./робот 1.0x
+- **value**: -24
+- **unit**: % экономии затрат
+- **relative_saving_pct**: -24
+- **claim_type**: EST
+- **source_ids**: B2-S17;B2-S18
+- **locator**: Table 1; Table 14
+- **evidence_grade**: E2
+- **design**: сравнительная оценка процесса, часть входов от партнеров
+- **confounders**: геометрия, загрузка, ставки, подготовка, границы операции
+- **limitations**: таблица доступна в индексе; проектные исходники и фактические платежи NA; не причинный эффект
+
+## B2-K03 — SafeAI
+- **claim_id**: B2-E03
+- **technology**: Роботы
+- **geography**: многострановая серия; страна конкретного объекта NA
+- **customer_supplier**: Produktiva / SafeAI
+- **period**: до 2022
+- **segment**: строительные операции
+- **scale**: 1–2 проекта на тип; вся серия 12
+- **function**: перевозка
+- **baseline**: традиционная операция
+- **counterfactual**: сопоставление авторов с традиционным процессом
+- **control_group**: нет рандомизации; сравнение
+- **observation_period**: NA
+- **sample**: 1–2 проекта на тип; вся серия 12
+- **metric**: стоимость операции
+- **baseline_value**: NA
+- **result_value**: NA
+- **result**: изменение стоимости +13%; отношение сроков традиц./робот 0.7x
+- **value**: -13
+- **unit**: % экономии затрат
+- **relative_saving_pct**: -13
+- **claim_type**: EST
+- **source_ids**: B2-S17;B2-S18
+- **locator**: Table 1; Table 14
+- **evidence_grade**: E2
+- **design**: сравнительная оценка процесса, часть входов от партнеров
+- **confounders**: геометрия, загрузка, ставки, подготовка, границы операции
+- **limitations**: таблица доступна в индексе; проектные исходники и фактические платежи NA; не причинный эффект
+
+## B2-K04 — Canvas
+- **claim_id**: B2-E04
+- **technology**: Роботы
+- **geography**: многострановая серия; страна конкретного объекта NA
+- **customer_supplier**: Swinerton и DPR / Canvas
+- **period**: до 2022
+- **segment**: строительные операции
+- **scale**: 1–2 проекта на тип; вся серия 12
+- **function**: отделка стен
+- **baseline**: традиционная операция
+- **counterfactual**: сопоставление авторов с традиционным процессом
+- **control_group**: нет рандомизации; сравнение
+- **observation_period**: NA
+- **sample**: 1–2 проекта на тип; вся серия 12
+- **metric**: стоимость операции
+- **baseline_value**: NA
+- **result_value**: NA
+- **result**: изменение стоимости -8%; отношение сроков традиц./робот 2.0x
+- **value**: 8
+- **unit**: % экономии затрат
+- **relative_saving_pct**: 8
+- **claim_type**: EST
+- **source_ids**: B2-S17;B2-S18
+- **locator**: Table 1; Table 14
+- **evidence_grade**: E2
+- **design**: сравнительная оценка процесса, часть входов от партнеров
+- **confounders**: геометрия, загрузка, ставки, подготовка, границы операции
+- **limitations**: таблица доступна в индексе; проектные исходники и фактические платежи NA; не причинный эффект
+
+## B2-K05 — TyBot
+- **claim_id**: B2-E05
+- **technology**: Роботы
+- **geography**: многострановая серия; страна конкретного объекта NA
+- **customer_supplier**: Implenia и Traylor Brothers / TyBot
+- **period**: до 2022
+- **segment**: строительные операции
+- **scale**: 1–2 проекта на тип; вся серия 12
+- **function**: вязка арматуры
+- **baseline**: традиционная операция
+- **counterfactual**: сопоставление авторов с традиционным процессом
+- **control_group**: нет рандомизации; сравнение
+- **observation_period**: NA
+- **sample**: 1–2 проекта на тип; вся серия 12
+- **metric**: стоимость операции
+- **baseline_value**: NA
+- **result_value**: NA
+- **result**: изменение стоимости -29%; отношение сроков традиц./робот 1.8x
+- **value**: 29
+- **unit**: % экономии затрат
+- **relative_saving_pct**: 29
+- **claim_type**: EST
+- **source_ids**: B2-S17;B2-S18
+- **locator**: Table 1; Table 14
+- **evidence_grade**: E2
+- **design**: сравнительная оценка процесса, часть входов от партнеров
+- **confounders**: геометрия, загрузка, ставки, подготовка, границы операции
+- **limitations**: таблица доступна в индексе; проектные исходники и фактические платежи NA; не причинный эффект
+
+## B2-K06 — Civ
+- **claim_id**: B2-E06
+- **technology**: Роботы
+- **geography**: многострановая серия; страна конкретного объекта NA
+- **customer_supplier**: MT Højgaard / Civ Robotics
+- **period**: до 2022
+- **segment**: строительные операции
+- **scale**: 1–2 проекта на тип; вся серия 12
+- **function**: разметка
+- **baseline**: традиционная операция
+- **counterfactual**: сопоставление авторов с традиционным процессом
+- **control_group**: нет рандомизации; сравнение
+- **observation_period**: NA
+- **sample**: 1–2 проекта на тип; вся серия 12
+- **metric**: стоимость операции
+- **baseline_value**: NA
+- **result_value**: NA
+- **result**: изменение стоимости -84%; отношение сроков традиц./робот 10.3x
+- **value**: 84
+- **unit**: % экономии затрат
+- **relative_saving_pct**: 84
+- **claim_type**: EST
+- **source_ids**: B2-S17;B2-S18
+- **locator**: Table 1; Table 14
+- **evidence_grade**: E2
+- **design**: сравнительная оценка процесса, часть входов от партнеров
+- **confounders**: геометрия, загрузка, ставки, подготовка, границы операции
+- **limitations**: таблица доступна в индексе; проектные исходники и фактические платежи NA; не причинный эффект
+
+## B2-K07 — Мост 19538
+- **claim_id**: B2-E07
+- **technology**: Дроны
+- **geography**: США, Миннесота
+- **customer_supplier**: MnDOT / поставщик NA
+- **period**: до 2022
+- **segment**: обследование мостов
+- **scale**: 1 строка / объект
+- **function**: UAS assisted inspection
+- **baseline**: традиционная инспекция
+- **counterfactual**: сопоставление затрат по объекту
+- **control_group**: нет рандомизации; сравнение
+- **observation_period**: до обмена опытом 2022
+- **sample**: 1 строка / объект
+- **metric**: стоимость обследования
+- **baseline_value**: 1080
+- **result_value**: 1860
+- **result**: 1080 → 1860 USD; экономия -72.22%
+- **value**: -72.2222
+- **unit**: % экономии
+- **relative_saving_pct**: -72.2222
+- **claim_type**: CALC
+- **source_ids**: B2-S19
+- **locator**: Figure 1, PDF p.7
+- **evidence_grade**: E2
+- **design**: сравнение смет/затрат агентства
+- **confounders**: доступность, перекрытия, объем осмотра, труд
+- **limitations**: не уточнено факт оплаты или расчет; не полное замещение инспекции
+
+## B2-K08 — Мост 4175
+- **claim_id**: B2-E08
+- **technology**: Дроны
+- **geography**: США, Миннесота
+- **customer_supplier**: MnDOT / поставщик NA
+- **period**: до 2022
+- **segment**: обследование мостов
+- **scale**: 1 строка / объект
+- **function**: UAS assisted inspection
+- **baseline**: традиционная инспекция
+- **counterfactual**: сопоставление затрат по объекту
+- **control_group**: нет рандомизации; сравнение
+- **observation_period**: до обмена опытом 2022
+- **sample**: 1 строка / объект
+- **metric**: стоимость обследования
+- **baseline_value**: 15980
+- **result_value**: 13160
+- **result**: 15980 → 13160 USD; экономия 17.65%
+- **value**: 17.6471
+- **unit**: % экономии
+- **relative_saving_pct**: 17.6471
+- **claim_type**: CALC
+- **source_ids**: B2-S19
+- **locator**: Figure 1, PDF p.7
+- **evidence_grade**: E2
+- **design**: сравнение смет/затрат агентства
+- **confounders**: доступность, перекрытия, объем осмотра, труд
+- **limitations**: не уточнено факт оплаты или расчет; не полное замещение инспекции
+
+## B2-K09 — Мост 27004
+- **claim_id**: B2-E09
+- **technology**: Дроны
+- **geography**: США, Миннесота
+- **customer_supplier**: MnDOT / поставщик NA
+- **period**: до 2022
+- **segment**: обследование мостов
+- **scale**: 1 строка / объект
+- **function**: UAS assisted inspection
+- **baseline**: традиционная инспекция
+- **counterfactual**: сопоставление затрат по объекту
+- **control_group**: нет рандомизации; сравнение
+- **observation_period**: до обмена опытом 2022
+- **sample**: 1 строка / объект
+- **metric**: стоимость обследования
+- **baseline_value**: 6080
+- **result_value**: 4340
+- **result**: 6080 → 4340 USD; экономия 28.62%
+- **value**: 28.6184
+- **unit**: % экономии
+- **relative_saving_pct**: 28.6184
+- **claim_type**: CALC
+- **source_ids**: B2-S19
+- **locator**: Figure 1, PDF p.7
+- **evidence_grade**: E2
+- **design**: сравнение смет/затрат агентства
+- **confounders**: доступность, перекрытия, объем осмотра, труд
+- **limitations**: не уточнено факт оплаты или расчет; не полное замещение инспекции
+
+## B2-K10 — Мост 27831
+- **claim_id**: B2-E10
+- **technology**: Дроны
+- **geography**: США, Миннесота
+- **customer_supplier**: MnDOT / поставщик NA
+- **period**: до 2022
+- **segment**: обследование мостов
+- **scale**: 1 строка / объект
+- **function**: UAS assisted inspection
+- **baseline**: традиционная инспекция
+- **counterfactual**: сопоставление затрат по объекту
+- **control_group**: нет рандомизации; сравнение
+- **observation_period**: до обмена опытом 2022
+- **sample**: 1 строка / объект
+- **metric**: стоимость обследования
+- **baseline_value**: 2580
+- **result_value**: 540
+- **result**: 2580 → 540 USD; экономия 79.07%
+- **value**: 79.0698
+- **unit**: % экономии
+- **relative_saving_pct**: 79.0698
+- **claim_type**: CALC
+- **source_ids**: B2-S19
+- **locator**: Figure 1, PDF p.7
+- **evidence_grade**: E2
+- **design**: сравнение смет/затрат агентства
+- **confounders**: доступность, перекрытия, объем осмотра, труд
+- **limitations**: не уточнено факт оплаты или расчет; не полное замещение инспекции
+
+## B2-K11 — Utah SR20
+- **claim_id**: B2-E11
+- **technology**: BIM + UAS + e-construction
+- **geography**: США, Юта
+- **customer_supplier**: UDOT / NA
+- **period**: до 2019
+- **segment**: дороги
+- **scale**: 1 проект
+- **function**: сверка факта с 3D контрактной моделью
+- **baseline**: традиционные инструменты инспекции
+- **counterfactual**: сравнение с планом и обычным процессом; точные исходники NA
+- **control_group**: нет рандомизации; сравнение
+- **observation_period**: NA
+- **sample**: 1 проект
+- **metric**: экономия проекта
+- **baseline_value**: NA
+- **result_value**: NA
+- **result**: экономия около 83000 USD, производительность +45%, завершение на 25 дней раньше
+- **value**: 83000
+- **unit**: USD
+- **relative_saving_pct**: NA
+- **claim_type**: EST
+- **source_ids**: B2-S20
+- **locator**: Gaining Access, Gathering Data
+- **evidence_grade**: E2
+- **design**: отчет заказчика, bundle
+- **confounders**: планирование, сезон, подрядчики, комплекс мер
+- **limitations**: нет разложения вклада BIM и UAS; не доказательство ROI
+
+## B2-K12 — Autodesk Toronto MaRS
+- **claim_id**: B2-E12
+- **technology**: Generative design
+- **geography**: Канада
+- **customer_supplier**: Autodesk Research / The Living
+- **period**: до 2018
+- **segment**: офисный fit-out
+- **scale**: 60 тыс. ft²; опрос 250 работников
+- **function**: оптимизация планировки
+- **baseline**: ручная планировка
+- **counterfactual**: качественное сравнение; время разработки и тестов
+- **control_group**: нет рандомизации; сравнение
+- **observation_period**: NA
+- **sample**: 60 тыс. ft²; опрос 250 работников
+- **metric**: время проектирования
+- **baseline_value**: NA
+- **result_value**: NA
+- **result**: существенной экономии времени проектирования не сообщено; ~10000 вариантов
+- **value**: NA
+- **unit**: NA
+- **relative_saving_pct**: NA
+- **claim_type**: FACT
+- **source_ids**: B2-S21
+- **locator**: What time did it save?
+- **evidence_grade**: E1
+- **design**: интервью автора внедрения
+- **confounders**: разработка алгоритма, тестирование, отсутствие стоимости и MEP
+- **limitations**: нет численного эффекта; не эквивалент нулю; реальный R&D
+
+## B2-K13 — Clement Canopy
+- **claim_id**: B2-E13
+- **technology**: PPVC
+- **geography**: Сингапур
+- **customer_supplier**: команда проекта / поставщики NA
+- **period**: 2019
+- **segment**: многоэтажное жилье
+- **scale**: 2 корпуса по 40 этажей
+- **function**: объемные железобетонные модули
+- **baseline**: среднее 2017 для non-landed residential
+- **counterfactual**: benchmark отрасли, не аналогичный контроль
+- **control_group**: нет рандомизации; сравнение
+- **observation_period**: монтаж ~1 год; сдача Q1 2019
+- **sample**: 2 корпуса по 40 этажей
+- **metric**: производительность
+- **baseline_value**: 0.357
+- **result_value**: 0.613
+- **result**: 0.357 → 0.613 м²/чел.-день; +71.71% к benchmark
+- **value**: 71.7087
+- **unit**: % прироста
+- **relative_saving_pct**: NA
+- **claim_type**: CALC
+- **source_ids**: B2-S22
+- **locator**: Abstract, pp.111–124
+- **evidence_grade**: E2
+- **design**: проект vs отраслевой benchmark
+- **confounders**: состав работ, заводской труд, масштаб, период
+- **limitations**: границы учета труда требуют полного текста; не универсальная экономия
+
+## B2-K14 — Crossrail
+- **claim_id**: B2-E14
+- **technology**: BIM/CDE
+- **geography**: Великобритания
+- **customer_supplier**: Crossrail Ltd / цепочка подрядчиков
+- **period**: до 2016
+- **segment**: железная дорога
+- **scale**: мегапроект
+- **function**: координация проектирования
+- **baseline**: типичные контракты (не контрфактуал)
+- **counterfactual**: неформальный benchmark
+- **control_group**: нет рандомизации; сравнение
+- **observation_period**: NA
+- **sample**: мегапроект
+- **metric**: отходы/график
+- **baseline_value**: NA
+- **result_value**: NA
+- **result**: интервью: ~2% waste vs до 8% типичных контрактов; позже перенос открытия
+- **value**: NA
+- **unit**: NA
+- **relative_saving_pct**: NA
+- **claim_type**: EST
+- **source_ids**: B2-S26;B2-S27;B2-S28
+- **locator**: Concrete time or cost savings?; Delay report
+- **evidence_grade**: E1
+- **design**: интервью + общественный контроль
+- **confounders**: сложность, интеграция систем, состав контрактов
+- **limitations**: не измеренная причинная экономия, не вычислять 75% эффект
+
+## B2-K15 — BIM clash study
+- **claim_id**: B2-E15
+- **technology**: BIM/CDE
+- **geography**: география проекта NA
+- **customer_supplier**: авторы / заказчик NA
+- **period**: до 2020
+- **segment**: многомиллионный проект
+- **scale**: 1 проект
+- **function**: устранение коллизий
+- **baseline**: гипотетические расходы на неустраненные коллизии
+- **counterfactual**: расчетная схема авторов
+- **control_group**: нет рандомизации; сравнение
+- **observation_period**: NA
+- **sample**: 1 проект
+- **metric**: потенциальная экономия
+- **baseline_value**: NA
+- **result_value**: NA
+- **result**: оцененные предотвращенные расходы 20% контрактной стоимости
+- **value**: 20
+- **unit**: % контракта
+- **relative_saving_pct**: NA
+- **claim_type**: EST
+- **source_ids**: B2-S29
+- **locator**: Abstract
+- **evidence_grade**: E2
+- **design**: модельный counterfactual
+- **confounders**: доля коллизий, обнаруживаемых и без BIM; двойной учет
+- **limitations**: не измеренный фактический платеж
+
+## B2-K16 — РусГидро: три ГЭС
+- **claim_id**: B2-E16
+- **technology**: Цифровая модель + AI + UAS
+- **geography**: РФ
+- **customer_supplier**: РусГидро / РусГидро ИТ-сервис
+- **period**: 2025–2026
+- **segment**: эксплуатация ГТС
+- **scale**: 3 ГЭС
+- **function**: аэросъемка, анализ изменений
+- **baseline**: визуальные обследования
+- **counterfactual**: NA
+- **control_group**: нет рандомизации; NA
+- **observation_period**: с 2025
+- **sample**: 3 ГЭС
+- **metric**: масштаб внедрения
+- **baseline_value**: NA
+- **result_value**: NA
+- **result**: внедрение на трех ГЭС; полет около 30 мин; простои и стоимость NA
+- **value**: 3
+- **unit**: ГЭС
+- **relative_saving_pct**: NA
+- **claim_type**: FACT
+- **source_ids**: B2-S30;B2-S31
+- **locator**: Абзацы о полете и объектах
+- **evidence_grade**: E2
+- **design**: сообщение владельца; не оценка эффекта
+- **confounders**: сезон, геометрия, регламент инспекции
+- **limitations**: не использовать 15–20% простоев; смежная эксплуатация
+
+## B2-K17 — SEAC EIS
+- **claim_id**: B2-E17
+- **technology**: Аналитика энергии
+- **geography**: США
+- **customer_supplier**: 104 организации всего / DOE LBNL
+- **period**: 2016–2020
+- **segment**: коммерческие здания, эксплуатация
+- **scale**: когорта; n EIS отдельно NA
+- **function**: energy information systems
+- **baseline**: энергопотребление до внедрения
+- **counterfactual**: наблюдательное сравнение
+- **control_group**: нет рандомизации; сравнение
+- **observation_period**: 2 года (медианы)
+- **sample**: когорта; n EIS отдельно NA
+- **metric**: энергия
+- **baseline_value**: NA
+- **result_value**: NA
+- **result**: медианная экономия энергии 3%
+- **value**: 3
+- **unit**: % энергии
+- **relative_saving_pct**: NA
+- **claim_type**: FACT
+- **source_ids**: B2-S24
+- **locator**: Summary
+- **evidence_grade**: E2
+- **design**: наблюдательная когорта
+- **confounders**: погода, occupancy, тарифы, commissioning
+- **limitations**: не отдельный проект, не цифровой двойник, не сектор F
+
+## B2-K18 — SEAC FDD
+- **claim_id**: B2-E18
+- **technology**: FDD / аналитика эксплуатации
+- **geography**: США
+- **customer_supplier**: 104 организации всего / DOE LBNL
+- **period**: 2016–2020
+- **segment**: коммерческие здания, эксплуатация
+- **scale**: когорта; n FDD отдельно NA
+- **function**: fault detection and diagnostics
+- **baseline**: энергопотребление до внедрения
+- **counterfactual**: наблюдательное сравнение
+- **control_group**: нет рандомизации; сравнение
+- **observation_period**: 2 года (медианы)
+- **sample**: когорта; n FDD отдельно NA
+- **metric**: энергия
+- **baseline_value**: NA
+- **result_value**: NA
+- **result**: медианная экономия энергии 9%
+- **value**: 9
+- **unit**: % энергии
+- **relative_saving_pct**: NA
+- **claim_type**: FACT
+- **source_ids**: B2-S24;B2-S25
+- **locator**: Summary; FEMP benefits
+- **evidence_grade**: E2
+- **design**: наблюдательная когорта
+- **confounders**: погода, occupancy, исправление неисправностей
+- **limitations**: не отдельный проект, не причинная оценка, не DT
+
+
+**B2-K08, уточнение:** FHWA fig.1 указывает 2280 USD экономии, но 15980−13160=2820 USD. Расчет 17.65% опирается на две колонки стоимости, исходное расхождение требует проверки.

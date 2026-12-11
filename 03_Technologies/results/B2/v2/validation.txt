@@ -1,0 +1,9 @@
+PASS: 32 required artifacts exist and nonempty.
+PASS: 9 parsed protocol schemas; mandatory exact headers checked.
+PASS: IDs unique and checked references resolve (claim/source/indicator/calculation/driver/assumption).
+Sources: 59; claims: 61; case cards: 18; gaps: 13.
+Q COMPLETE 2/6, reviewed 6/6; F COMPLETE 4/4, reviewed 4/4.
+PARTIAL evidence Gate 2; validation is structural and arithmetic, not external fact check.
+Some source excerpts not full-text. See sources.csv and gaps.csv.
+PASS: all 12 exact CSV schemas independently compared with P7/P7.1, including links, coverage and lesson_sources.
+PASS: coverage references expanded and verified.
