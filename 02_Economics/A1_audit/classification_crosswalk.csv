@@ -1,0 +1,6 @@
+﻿geography,classification,construction_scope,comparable_metric,noncomparable_metric,status,source
+Мир,ISIC Rev.4 F,41–43,GVA at basic prices,market value of assets,verified,A1-S001
+Россия,ОКВЭД2 F,41–43 (requires official confirmation),ВДС F,"объем работ, ввод",partial,NA
+США,NAICS 23,construction (crosswalk not fully verified),BEA GVA construction,Census put in place,partial,A1-S002
+ЕС,NACE Rev.2 F,41–43 (crosswalk not fully verified),GVA F,"production index, permits",partial,A1-S012
+Китай,GB/T4754-2017 E (candidate),construction separate from real estate,NBS GVA construction,developer investment including land,partial,A1-S015;A1-S016

@@ -1,0 +1,66 @@
+﻿calculation_id,formula,input_claim_ids,assumptions_ids,result,unit,range,checks
+A1-K001,((82.0/58.4)**(1/9)-1)*100,A1-C0001;A1-C0019,NA,3.8431585691722336,%/year,NA,arithmetic recomputed from registry values
+A1-K002,((108.1/82.0)**(1/6)-1)*100,A1-C0019;A1-C0031,NA,4.7133306601555125,%/year,NA,arithmetic recomputed from registry values
+A1-K003,63.5/108.1*100,A1-C0032;A1-C0031,NA,58.74190564292322,%,NA,arithmetic recomputed from registry values
+A1-K004,"mean(651.8,663.5,658.2,653.6)",A1-C0048;A1-C0049;A1-C0050;A1-C0051,NA,656.775,billion chained 2017 USD,NA,arithmetic recomputed from registry values
+A1-K005,"mean(640.1,651.2,652.4,652.1)",A1-C0053;A1-C0054;A1-C0055;A1-C0056,NA,648.95,billion chained 2017 USD,NA,arithmetic recomputed from registry values
+A1-K006,"mean(668.5,666.8,665.2,680.3)",A1-C0058;A1-C0059;A1-C0060;A1-C0061,NA,670.2,billion chained 2017 USD,NA,arithmetic recomputed from registry values
+A1-K007,"mean(689.7,691.9,704.8,703.9)",A1-C0063;A1-C0064;A1-C0065;A1-C0066,NA,697.575,billion chained 2017 USD,NA,arithmetic recomputed from registry values
+A1-K008,"mean(707.2,719.9,721.9,735.9)",A1-C0068;A1-C0069;A1-C0070;A1-C0071,NA,721.225,billion chained 2017 USD,NA,arithmetic recomputed from registry values
+A1-K009,"mean(746.1,763.3,770.8,777.4)",A1-C0073;A1-C0074;A1-C0075;A1-C0076,NA,764.4,billion chained 2017 USD,NA,arithmetic recomputed from registry values
+A1-K010,"mean(796.5,795.9,805.3,819.8)",A1-C0078;A1-C0079;A1-C0080;A1-C0081,NA,804.375,billion chained 2017 USD,NA,arithmetic recomputed from registry values
+A1-K011,"mean(836.1,833.2,837.2,854.4)",A1-C0083;A1-C0084;A1-C0085;A1-C0086,NA,840.225,billion chained 2017 USD,NA,arithmetic recomputed from registry values
+A1-K012,"mean(864.9,859.9,865.3,864.9)",A1-C0088;A1-C0089;A1-C0090;A1-C0091,NA,863.75,billion chained 2017 USD,NA,arithmetic recomputed from registry values
+A1-K013,"mean(877.3,881.5,887.6,882.7)",A1-C0093;A1-C0094;A1-C0095;A1-C0096,NA,882.275,billion chained 2017 USD,NA,arithmetic recomputed from registry values
+A1-K014,"mean(870.1,826.2,873.4,884.1)",A1-C0098;A1-C0099;A1-C0100;A1-C0101,NA,863.45,billion chained 2017 USD,NA,arithmetic recomputed from registry values
+A1-K015,"mean(894.7,902.1,883.7,859.8)",A1-C0103;A1-C0104;A1-C0105;A1-C0106,NA,885.075,billion chained 2017 USD,NA,arithmetic recomputed from registry values
+A1-K016,"mean(872.6,837.2,806.0,806.3)",A1-C0108;A1-C0109;A1-C0110;A1-C0111,NA,830.525,billion chained 2017 USD,NA,arithmetic recomputed from registry values
+A1-K017,"mean(810.8,819.0,842.3,852.2)",A1-C0113;A1-C0114;A1-C0115;A1-C0116,NA,831.075,billion chained 2017 USD,NA,arithmetic recomputed from registry values
+A1-K018,"mean(863.2,870.0,872.5,880.5)",A1-C0118;A1-C0119;A1-C0120;A1-C0121,NA,871.55,billion chained 2017 USD,NA,arithmetic recomputed from registry values
+A1-K019,"mean(882.3,890.9,889.1,885.0)",A1-C0123;A1-C0124;A1-C0125;A1-C0126,NA,886.825,billion chained 2017 USD,NA,arithmetic recomputed from registry values
+A1-K020,((882.275/656.775)**(1/9)-1)*100,A1-C0052;A1-C0097,NA,3.3339521791144744,%/year,NA,arithmetic recomputed from registry values
+A1-K021,((886.825/882.275)**(1/6)-1)*100,A1-C0097;A1-C0127,NA,0.08576792301673297,%/year,NA,arithmetic recomputed from registry values
+A1-K022,(2164373/2194752-1)*100,A1-C0141;A1-C0142,NA,-1.3841655002478692,%,NA,arithmetic recomputed from registry values
+A1-K023,(917389/940671-1)*100,A1-C0144;A1-C0145,NA,-2.4750417521109958,%,NA,arithmetic recomputed from registry values
+A1-K024,(1246985/1254081-1)*100,A1-C0147;A1-C0148,NA,-0.56583266950061,%,NA,arithmetic recomputed from registry values
+A1-K025,(24140/24353-1)*100,A1-C0150;A1-C0151,NA,-0.8746355685131157,%,NA,arithmetic recomputed from registry values
+A1-K026,(106399/104374-1)*100,A1-C0153;A1-C0154,NA,1.9401383486308932,%,NA,arithmetic recomputed from registry values
+A1-K027,(121979/132345-1)*100,A1-C0156;A1-C0157,NA,-7.832558842419434,%,NA,arithmetic recomputed from registry values
+A1-K028,(69101/69036-1)*100,A1-C0159;A1-C0160,NA,0.09415377484212062,%,NA,arithmetic recomputed from registry values
+A1-K029,(138089/138223-1)*100,A1-C0162;A1-C0163,NA,-0.09694479211129758,%,NA,arithmetic recomputed from registry values
+A1-K030,(4900/4219-1)*100,A1-C0165;A1-C0166,NA,16.14126570277317,%,NA,arithmetic recomputed from registry values
+A1-K031,(19543/18622-1)*100,A1-C0168;A1-C0169,NA,4.945763075931686,%,NA,arithmetic recomputed from registry values
+A1-K032,(43225/40963-1)*100,A1-C0171;A1-C0172,NA,5.522056490003169,%,NA,arithmetic recomputed from registry values
+A1-K033,(68410/65683-1)*100,A1-C0174;A1-C0175,NA,4.15175920710078,%,NA,arithmetic recomputed from registry values
+A1-K034,(29483/29553-1)*100,A1-C0177;A1-C0178,NA,-0.23686258586268494,%,NA,arithmetic recomputed from registry values
+A1-K035,(158253/155898-1)*100,A1-C0180;A1-C0181,NA,1.5106030866335773,%,NA,arithmetic recomputed from registry values
+A1-K036,(142981/144406-1)*100,A1-C0183;A1-C0184,NA,-0.9868011024472656,%,NA,arithmetic recomputed from registry values
+A1-K037,(52527/46136-1)*100,A1-C0186;A1-C0187,NA,13.852522975550553,%,NA,arithmetic recomputed from registry values
+A1-K038,(35219/32887-1)*100,A1-C0189;A1-C0190,NA,7.090947790920432,%,NA,arithmetic recomputed from registry values
+A1-K039,(12333/11653-1)*100,A1-C0192;A1-C0193,NA,5.835407191281217,%,NA,arithmetic recomputed from registry values
+A1-K040,(220401/235730-1)*100,A1-C0195;A1-C0196,NA,-6.502778602638615,%,NA,arithmetic recomputed from registry values
+A1-K041,(516844/498708-1)*100,A1-C0198;A1-C0199,NA,3.6365969665616005,%,NA,arithmetic recomputed from registry values
+A1-K042,(1647529/1696044-1)*100,A1-C0201;A1-C0202,NA,-2.860480034716084,%,NA,arithmetic recomputed from registry values
+A1-K043,(905154/929547-1)*100,A1-C0204;A1-C0205,NA,-2.624181456128627,%,NA,arithmetic recomputed from registry values
+A1-K044,(419636/433280-1)*100,A1-C0207;A1-C0208,NA,-3.1490029542097453,%,NA,arithmetic recomputed from registry values
+A1-K045,(114593/125113-1)*100,A1-C0210;A1-C0211,NA,-8.408398807478035,%,NA,arithmetic recomputed from registry values
+A1-K046,86425/1401879*100,A1-C0216;A1-C0217,NA,6.164940055454144,%,NA,arithmetic recomputed from registry values
+A1-K047,((15.2/10.7)**(1/10)-1)*100,A1-C0255;A1-C0257,NA,3.5728629241743137,%/year,NA,arithmetic recomputed from registry values
+A1-K048,((13.9/9.7)**(1/15)-1)*100,A1-C0258;A1-C0259,NA,2.4274131133178445,%/year,NA,arithmetic recomputed from registry values
+A1-K049,-14.7-(-0.1),A1-C0269;A1-C0266,NA,-14.6,percentage points,NA,arithmetic recomputed from registry values
+A1-K050,12.8-(2.1),A1-C0271;A1-C0267,NA,10.700000000000001,percentage points,NA,arithmetic recomputed from registry values
+A1-K051,5.6-(2.9),A1-C0273;A1-C0268,NA,2.6999999999999997,percentage points,NA,arithmetic recomputed from registry values
+A1-K052,-14.7-(-0.3),A1-C0275;A1-C0266,NA,-14.399999999999999,percentage points,NA,arithmetic recomputed from registry values
+A1-K053,12.8-(1.2),A1-C0277;A1-C0267,NA,11.600000000000001,percentage points,NA,arithmetic recomputed from registry values
+A1-K054,100*(1+0.014274131133178445)**(2030-2026),A1-C0255;A1-C0257;A1-C0258;A1-C0259,A1-A001,105.83307044284236,index 2026=100,NA,arithmetic recomputed from registry values
+A1-K055,100*(1+0.014274131133178445)**(2035-2026),A1-C0255;A1-C0257;A1-C0258;A1-C0259,A1-A001,113.60518186357058,index 2026=100,NA,arithmetic recomputed from registry values
+A1-K056,100*(1+0.014274131133178445)**(2040-2026),A1-C0255;A1-C0257;A1-C0258;A1-C0259,A1-A001,121.94805737234289,index 2026=100,NA,arithmetic recomputed from registry values
+A1-K057,100*(1+0.024274131133178445)**(2030-2026),A1-C0255;A1-C0257;A1-C0258;A1-C0259,A1-A001,110.06894849017708,index 2026=100,NA,arithmetic recomputed from registry values
+A1-K058,100*(1+0.024274131133178445)**(2035-2026),A1-C0255;A1-C0257;A1-C0258;A1-C0259,A1-A001,124.09258730073604,index 2026=100,NA,arithmetic recomputed from registry values
+A1-K059,100*(1+0.024274131133178445)**(2040-2026),A1-C0255;A1-C0257;A1-C0258;A1-C0259,A1-A001,139.902946600467,index 2026=100,NA,arithmetic recomputed from registry values
+A1-K060,100*(1+0.03572862924174314)**(2030-2026),A1-C0255;A1-C0257;A1-C0258;A1-C0259,A1-A001,115.07577915688209,index 2026=100,NA,arithmetic recomputed from registry values
+A1-K061,100*(1+0.03572862924174314)**(2035-2026),A1-C0255;A1-C0257;A1-C0258;A1-C0259,A1-A001,137.15568997098626,index 2026=100,NA,arithmetic recomputed from registry values
+A1-K062,100*(1+0.03572862924174314)**(2040-2026),A1-C0255;A1-C0257;A1-C0258;A1-C0259,A1-A001,163.4721348770661,index 2026=100,NA,arithmetic recomputed from registry values
+A1-K063,100*(1+0.03427413113317845)**(2030-2026),A1-C0255;A1-C0257;A1-C0258;A1-C0259,A1-A001,114.4307250369968,index 2026=100,NA,arithmetic recomputed from registry values
+A1-K064,100*(1+0.03427413113317845)**(2035-2026),A1-C0255;A1-C0257;A1-C0258;A1-C0259,A1-A001,135.43189700994716,index 2026=100,NA,arithmetic recomputed from registry values
+A1-K065,100*(1+0.03427413113317845)**(2040-2026),A1-C0255;A1-C0257;A1-C0258;A1-C0259,A1-A001,160.2873592016726,index 2026=100,NA,arithmetic recomputed from registry values

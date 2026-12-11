@@ -1,0 +1,6 @@
+﻿publisher,forecast_vintage,target_year,forecast_pct,actual_pct,actual_minus_forecast_pp,forecast_claim,actual_claim,error_claim,limitations,forecast_source,actual_source
+Experian,2020-01,2020,-0.1,-14.7,-14.6,A1-C0269,A1-C0266,A1-C0270,forecast method/assumptions not fully disclosed,A1-S019,A1-S020
+Experian,2020-01,2021,2.1,12.8,10.7,A1-C0271,A1-C0267,A1-C0272,forecast method/assumptions not fully disclosed,A1-S019,A1-S020
+Experian,2020-01,2022,2.9,5.6,2.7,A1-C0273,A1-C0268,A1-C0274,forecast method/assumptions not fully disclosed,A1-S019,A1-S020
+CPA,2020-01,2020,-0.3,-14.7,-14.4,A1-C0275,A1-C0266,A1-C0276,forecast method/assumptions not fully disclosed,A1-S019,A1-S020
+CPA,2020-01,2021,1.2,12.8,11.6,A1-C0277,A1-C0267,A1-C0278,forecast method/assumptions not fully disclosed,A1-S019,A1-S020

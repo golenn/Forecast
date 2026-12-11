@@ -1,0 +1,11 @@
+﻿indicator,original_value,unit,yoy_pct,level_claim_id,growth_claim_id,source_id
+Developer investment,82788,100 million current CNY,-17.2,A1-C0221,A1-C0222,A1-S016
+Residential investment,63514,100 million current CNY,-16.3,A1-C0223,A1-C0224,A1-S016
+Office investment,3203,100 million current CNY,-22.8,A1-C0225,A1-C0226,A1-S016
+Commercial investment,5947,100 million current CNY,-14.0,A1-C0227,A1-C0228,A1-S016
+Starts total,58770,10000 m²,-20.4,A1-C0229,A1-C0230,A1-S016
+Residential starts,42984,10000 m²,-19.8,A1-C0231,A1-C0232,A1-S016
+Completions total,60348,10000 m²,-18.1,A1-C0233,A1-C0234,A1-S016
+Residential completions,42830,10000 m²,-20.2,A1-C0235,A1-C0236,A1-S016
+Sold floor area,88101,10000 m²,-8.7,A1-C0237,A1-C0238,A1-S016
+Completed unsold floor area,76632,10000 m²,1.6,A1-C0239,A1-C0240,A1-S016

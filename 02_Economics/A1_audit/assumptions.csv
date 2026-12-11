@@ -1,0 +1,2 @@
+﻿assumption_id,statement,rationale,lower,base,upper,unit,source_ids,affected_claims,sensitivity,limitations
+A1-A001,"Условный индекс 2026=100; темпы Oxford endpoint CAGR как иллюстративные ориентиры, не прогноз на 2040",сравнение разных темпов без склейки уровней,1.4274,2.4274,3.5729,%/year,A1-S003;A1-S005,scenario values,"±1 п.п. к g2 — произвольный стресс, не оцененная эластичность",не учитывает макроусловия и не задает вероятности

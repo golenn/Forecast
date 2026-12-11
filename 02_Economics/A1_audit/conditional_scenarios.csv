@@ -1,0 +1,13 @@
+﻿scenario,growth_pct,year,index,claim_id,status
+stress lower,1.42741,2030,105.833,A1-C0279,conditional calculation
+stress lower,1.42741,2035,113.605,A1-C0280,conditional calculation
+stress lower,1.42741,2040,121.948,A1-C0281,conditional calculation
+Oxford2023 implied,2.42741,2030,110.069,A1-C0282,conditional calculation
+Oxford2023 implied,2.42741,2035,124.093,A1-C0283,conditional calculation
+Oxford2023 implied,2.42741,2040,139.903,A1-C0284,conditional calculation
+Oxford2021 implied,3.57286,2030,115.076,A1-C0285,conditional calculation
+Oxford2021 implied,3.57286,2035,137.156,A1-C0286,conditional calculation
+Oxford2021 implied,3.57286,2040,163.472,A1-C0287,conditional calculation
+stress upper,3.42741,2030,114.431,A1-C0288,conditional calculation
+stress upper,3.42741,2035,135.432,A1-C0289,conditional calculation
+stress upper,3.42741,2040,160.287,A1-C0290,conditional calculation

@@ -1,0 +1,5 @@
+﻿edge_id,from_id,to_id,sign,mechanism,lag,claim_ids,confidence,alternative_explanation
+A1-L01,A1-D01,A1-D02,+,дорогой капитал ограничивает рефинансирование,hypothesis 0–3y,NA,low,Китайская коррекция обусловлена также спросом; ставка РФ не свидетельство китайской причинности
+A1-L02,A1-D03,construction activity,+,бюджетный заказ,hypothesis 1–5y,NA,medium,инфляция увеличивает номинальные расходы
+A1-L03,A1-D04,renovation demand,+,регуляторные требования,2030–33,NA,medium,"отсрочки, исключения и нехватка финансирования"
+A1-L04,A1-D05,housing starts,+,формирование домохозяйств,hypothesis,NA,low,"размер семьи, пустующие объекты, география"
