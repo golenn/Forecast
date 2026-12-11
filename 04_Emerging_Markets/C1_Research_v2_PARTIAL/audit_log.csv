@@ -1,0 +1,7 @@
+﻿prior_topic,claim_ids,status,decision
+IMARC robotics $171.4bn,C1-C024;025;086,DISPUTED,"2024: IMARC 171.4 vs GVR 1.4, ratio 122.4; IFR AP4 niche, +16% units. Не заменять на million без erratum."
+Smart buildings,C1-C030–032;070,NOT_COMPARABLE,"Fortune 143 млрд 2025, GVR indexed 141.8 млн при собственном implementation 13.59 млрд. Исключить как чистый twin TAM."
+Modular,C1-C019–022;033–034,PARTIAL,MBI/FMI US permanent 20.5 млрд vs GVR global broad 114.8 млрд; не оценка расхождения одного рынка.
+3D printing,C1-C027–029;055,DISPUTED,"GVR 2033 51.4 трлн, прежний 2030 4.18 млрд; арифметика CAGR не разрешает масштаб. ICON подтверждает проект, не рынок."
+BIM / AI / drones,C1-C035–038;072–075,PARTIAL,"BIM software+services, AI включает robotics/CV/twin, drones hardware/service; исключить суммирование."
+Все остальные цифры исходного отчета,C1-G06,UNSUPPORTED,Полный отчет не найден; нельзя заявлять построчную перепроверку.

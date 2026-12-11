@@ -1,0 +1,16 @@
+﻿lecture_file,page,method_or_link,url_if_present,relevance,access_status,use_in_report,limitations
+"Full, 77 pp",7,WEF сценарии строительства,https://www.weforum.org/agenda/2018/06/construction-industry-future-scenarios-labour-technology/,технологии/координация,OPENED,F01/F03,не актуальные рыночные цифры
+"Л1, 29 pp",7,WEF сценарии строительства,https://www.weforum.org/agenda/2018/06/construction-industry-future-scenarios-labour-technology/,тот же источник,OPENED,F03,не независимое подтверждение
+Full,2,JRC weak signals,https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/221-emerging-technologies-could-shape-europes-future-2025-02-17_en,метод сканирования,INDEXED_OPEN_FAILED,F01,"аннотация, не рыночная статистика"
+Л1,2,JRC weak signals,https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/221-emerging-technologies-could-shape-europes-future-2025-02-17_en,метод,INDEXED_OPEN_FAILED,F01,тот же источник
+Full / Л1,2 / 2,Eurostat,https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Main_Page,знаменатели,OPENED,Q05,SBS NACE F не рынок продуктов
+Full / Л1,2 / 2,Росстат,https://rosstat.gov.ru/statistic,знаменатели РФ,OPEN_FAILED; альтернативная страница INDEXED,Q05,"S049: ввод, не цифровой бюджет"
+Full / Л1,18–23 / 17–22,"ошибки экстраполяции, принципы форсайта и нормативный прогноз",NA,методология,LOCAL_READ,все,нет экспертной панели в этом запуске
+Full,32–37,"iFORA, карты связей, вектор влияния",NA,системность и визуализация,LOCAL_READ,F01/F04,"ручная карта, не машинная семантика"
+Full,38,iFORA промышленный рейтинг,https://issek.hse.ru/news/494926896.html,пример рейтинга,OPENED,Q06,не переносить ранги на строительство
+Full,40,"джокеры, статья Чулока",https://rjm.spbu.ru/article/view/11638,определение,OPEN_FAILED,F02,использовано определение на слайде; не присваивать проценты
+Full,50,агрегация рыночных обзоров,NA,таксономия рынков,LOCAL_READ,Q01–03,год и методика отдельных оценок отсутствуют; не брать числа
+Full,53,слабые сигналы и джокеры,NA,различение сигнала/события,LOCAL_READ,F01/F02,гипотетические примеры
+Full,60,IEA Net Zero by 2050,https://www.iea.org/reports/net-zero-by-2050,нормативный сценарий,OPENED landing page,F03,исходный PDF не открыт в web; не прогноз спроса
+Full,69–77,"рыночные вопросы, типы данных, форсайт-ромб и баланс методов",NA,методология,LOCAL_READ,Q01–06/F01–04,нет Delphi и полноценного big data
+Л1,23–28,"форсайт проекты, уровни, стратегия",NA,границы модуля,LOCAL_READ,F03,не создавать общую 2×2

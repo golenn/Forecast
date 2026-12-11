@@ -1,0 +1,8 @@
+﻿question_id,queries_grouped,routes,result
+C1-Q01,AEC software product family; Procore 10-K; IFC; One Click LCA; construction procurement marketplace,"отчетность, открытые продуктовые документы",taxonomy
+C1-Q02,"Procore 2025 10-K; Autodesk FY26 AECO; Bentley 2025; MBI 2026; GVR AEC, IoT, robots; IFR AP4",SEC/association/market estimates; opens and finds,claims; sizes
+C1-Q03,IMARC construction robots 171 billion; GVR robot; 3D printing construction; Fortune smart building; GVR implementation,конфликтные оценки и IFR; проверка версий,audit_log
+C1-Q04,BLS cost estimators; BLS OEWS architects; Togal pricing; eTakeoff pricing; Revit price; Renga InternetShop; TIM developers count,официальные знаменатели + прайсы; actual penetration не установлено,calculations
+C1-Q05,site:mintrans.gov.ru ТИМ 49%; site:gov.cn 装配式建筑 2025; 湖南省 2026; Eurostat construction; Holcim ECOPact; GSA LEC awards; Glodon IR,"русский, английский, китайский; официальные/корпоративные источники",geography
+C1-Q06,источники Q02/Q05; comparison of metric boundaries,ручная матрица с NA и весами,ranking
+C1-F01–F04,WEF construction scenarios; JRC 221; IFC; EPBD; IFR; Procore M&A; Чулок article; IEA Net Zero,"проверка ссылок лекций, сценарный анализ; часть страниц не открылась","drivers, links, jokers, uncertainties, visuals"

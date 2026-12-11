@@ -1,0 +1,12 @@
+﻿market_id,market_definition,size,unit,period,type,forecast_cagr_pct,claim_ids,observed_growth_proxy,maturity,limitation
+M01,AEC ПО (широкий),12.0,USD млрд,2025,EST,NA,C1-C072,"22% Autodesk FY26, proxy",4,несопоставим с BIM-only
+M02,CDE/controls: рынок NA,NA,NA,NA,NA,NA,C1-C004,"15% Procore YoY, proxy",4,1.323 млрд выручка одной компании
+M03,AI in construction (широкий),6.2,USD млрд,2026,EST E1,26.4,C1-C036–037,NA,3,"прогнозный CAGR 2026–33, включает M05/M06"
+M04,smart buildings (широкий),143,USD млрд,2025,EST E1,NA,C1-C030,NA,4,не чистые twins; спорная единица других источников
+M05,construction robots (GVR версия),1.4,USD млрд,2024,EST E1,18,C1-C025–026,16% IFR units 2024,3,IMARC 171.4 исключить; рост 2025–30 прогноз
+M06,IoT in construction (широкий),11.5,USD млрд,2023,EST E1,16.2,C1-C073–074,NA,3,"включает smart homes, не чистые site"
+M07,закупочное посредничество,NA,NA,NA,NA,NA,C1-C069;077,NA,3,GMV и revenue NA
+M08,US permanent volumetric modular,20.5,USD млрд,2025,EST E2,6.5,C1-C019–021,NA,4,"США, строительный продукт не цифровой"
+M09,low-carbon materials,NA,NA,NA,NA,NA,C1-C049–054,доля ECOPact +5 п.п.,4,неизвестна глобальная выручка
+M10,LCA/EPD compliance,NA,NA,NA,NA,NA,C1-C068; S045,NA,3,регуляторный триггер не рынок
+M11,3D printed construction,NA,NA,NA,NA,NA,C1-C027–029;055,NA,2–3,аномальные оценки исключены

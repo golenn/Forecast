@@ -1,0 +1,12 @@
+﻿market_id,scale_score,growth_score,demand,maturity,barrier_ease,capture,score_equal,rank_equal,score_demand_capture,rank_demand_capture,score_barriers,rank_barriers,rank_min_single_perturbation,rank_max_single_perturbation,limits
+M01,NA,NA,5,4,3,4,4.0,1,4.25,1,3.75,1,1,2,"global proxy, not 6-criteria complete; analytical judgement"
+M02,NA,NA,5,4,3,4,4.0,1,4.25,1,3.75,1,1,2,"global proxy, not 6-criteria complete; analytical judgement"
+M03,NA,NA,3,3,3,4,3.25,3,3.3,5,3.25,3,3,6,"global proxy, not 6-criteria complete; analytical judgement"
+M04,NA,NA,4,4,2,3,3.25,3,3.4,3,2.95,6,3,6,"global proxy, not 6-criteria complete; analytical judgement"
+M05,NA,4,3,3,2,3,2.75,9,2.85,9,2.6,10,7,10,"global proxy, not 6-criteria complete; analytical judgement"
+M06,NA,NA,3,3,3,4,3.25,3,3.3,5,3.25,3,3,6,"global proxy, not 6-criteria complete; analytical judgement"
+M07,NA,NA,2,3,3,3,2.75,9,2.6,10,2.85,8,7,10,"global proxy, not 6-criteria complete; analytical judgement"
+M08,5 (US only),NA,4,4,2,2,3.0,7,3.1,7,2.7,9,3,8,"global proxy, not 6-criteria complete; analytical judgement"
+M09,NA,NA,4,4,2,3,3.25,3,3.4,3,2.95,6,3,6,"global proxy, not 6-criteria complete; analytical judgement"
+M10,NA,NA,2,3,3,4,3.0,7,2.9,8,3.1,5,3,8,"global proxy, not 6-criteria complete; analytical judgement"
+M11,NA,NA,2,2,1,2,1.75,11,1.85,11,1.6,11,11,11,"global proxy, not 6-criteria complete; analytical judgement"

@@ -1,0 +1,12 @@
+﻿market_id,world,russia,usa,eu27,china
+M01,Autodesk AECO 3.583 млрд FY26; C1-C007,49% с пилотами C1-C044,BLS/прайс сценарий C1-C080,"IFC применим, размер NA C1-C067","Glodon IR найден, цифры NA C1-S048"
+M02,Procore 1.323 млрд C1-C004,NA; ЕИС/поставщики,Procore США 1.128 млрд C1-C016,NA; TED и Nemetschek,NA; Glodon IR
+M03,PMR E1 C1-C036; M&A C1-C066,NA; платные пилоты,Togal прайс и модель C1-C079,NA; vendor contracts,NA; 智能建造采购
+M04,Bentley 48% owner/operator; Matterport cross-vertical,NA; цифровой паспорт/АСУЗ,"Matterport география NA, не рынок","EPBD драйвер C1-C068, не рынок",NA; 智慧楼宇 合同
+M05,IFR AP4 +16% units C1-C023,NA; ЕИС роботизация,NA; OEM отдельно,NA; IFR country data,NA; 建筑机器人 销量
+M06,OpenSpace 42k cumulative C1-C041,NA; БПЛА и стройконтроль,NA; FAA/поставщики,NA; EASA/TED,NA; 工地监测
+M07,"Cemex portal C1-C069, Mexico; Procore Pay C1-C077",NA; ЕИС GMV не комиссия,Procore Pay immaterial C1-C077,"NA; TED, private fees",NA; 集采平台 佣金
+M08,GVR E1 C1-C033,NA; Росстат материал стен ≠ modules,20.5 млрд оценка C1-C019,NA; Eurostat PRODCOM prefab,"Хунань/Чунцин C1-C046–048, не национальный рынок"
+M09,Holcim доли продуктовых продаж C1-C049–052,NA; сертификаты и поставки,GSA award C1-C053,"EPBD C1-C068, не продажи",NA; 绿色建材 销量
+M10,"One Click LCA функционал, цена NA C1-S045",NA; EPD/LCA закупки,NA; EPD/contract,EPBD Art.7 C1-C068,NA; 建筑碳核算
+M11,GVR оценки спорны C1-C027–029,NA; реальные вводы,ICON Wolf Ranch C1-C055,NA; printed wall contracts,NA; 3D打印建筑 合同
